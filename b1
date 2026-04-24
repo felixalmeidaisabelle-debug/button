@@ -1,0 +1,8 @@
+let historico = ["passo1"];
+
+// Ao avançar → empurra o novo passo no histórico
+historico.push(op.proximo);
+
+// Ao voltar → remove o último passo e renderiza o anterior
+historico.pop();
+renderPasso(historico[historico.length - 1]);
